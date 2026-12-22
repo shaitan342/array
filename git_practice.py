@@ -82,7 +82,8 @@ def choose_creating_array(width, height):
 
 def view_array(array):
     """View an array."""
-    print(array)
+    for row in array:
+        print(row)
 
 
 def replace_elements(array):
