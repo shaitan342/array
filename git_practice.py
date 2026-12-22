@@ -174,6 +174,7 @@ def main():
         if user_input == '2':
             if column is None:
                 print('Нельзя создать массив, сначала задайте его размер.')
+                continue
             array = choose_creating_array(column, row)
             if array is None:
                 continue
