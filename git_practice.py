@@ -16,29 +16,25 @@ def get_positive_int(promt):
 
 
 def check_for_mistakes(type_of_input, promt):
-    """Check for mistaks."""
+    """Check user input."""
     while True:
+        user_input = input(promt)
+
         if type_of_input == 1:
-            user_input = input(promt)
             try:
-                new_list = list(map(int, user_input.split()))
-                return new_list
+                return list(map(int, user_input.split()))
             except ValueError:
                 print('Введите целые числа через пробел.')
 
-        if type_of_input == 2:
-            user_input = input(promt)
-            if user_input not in ('a', 'b', 'c', 'd', 'e', '0'):
-                print('Введите один из представленных символов.')
-            else:
+        elif type_of_input == 2:
+            if user_input in ('a', 'b', 'c', 'd', 'e', '0'):
                 return user_input
+            print('Введите один из представленных символов.')
 
-        if type_of_input == 3:
-            user_input = input(promt)
+        elif type_of_input == 3:
             if user_input in ('0', '1', '2', '3', '4'):
                 return user_input
-            else:
-                print('Введите одно из представленных чисел.')
+            print('Введите одно из представленных чисел.')
 
 
 def input_array_size():
